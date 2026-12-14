@@ -1,0 +1,12 @@
+[package]
+name = "bgstore-publish"
+version.workspace = true
+edition.workspace = true
+description = "Makes signed store releases (package zip + manifest.json + manifest.json.sig) for the PocketBook BG Store"
+
+[dependencies]
+bgstore-core.workspace = true
+serde_json.workspace = true
+ed25519-dalek.workspace = true
+zip.workspace = true
+getrandom = "0.2"
