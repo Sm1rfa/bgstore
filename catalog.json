@@ -2,7 +2,7 @@
   "format": 1,
   "apps": [
     { "id": "bgstore", "github": "Sm1rfa/bgstore" },
-    { "id": "chitanka-lib", "github": "Sm1rfa/chitanka-lib" },
+    { "id": "bglib", "github": "Sm1rfa/chitanka-lib" },
     { "id": "comics-reader", "github": "Sm1rfa/comics-reader" }
   ]
 }
