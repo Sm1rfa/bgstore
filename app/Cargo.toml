@@ -1,0 +1,18 @@
+[package]
+name = "bgstore"
+version.workspace = true
+edition.workspace = true
+description = "PocketBook BG Store: install, update and remove apps on PocketBook e-readers (and a desktop simulator)"
+
+[dependencies]
+bgstore-core.workspace = true
+ab_glyph = "0.2"
+
+# Desktop simulator (Windows / Linux PC)
+[target.'cfg(not(all(target_arch = "arm", target_os = "linux")))'.dependencies]
+minifb = "0.28"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+# PocketBook: libinkview.so is loaded at runtime, so no SDK is needed to build
+[target.'cfg(all(target_arch = "arm", target_os = "linux"))'.dependencies]
+libloading = "0.8"

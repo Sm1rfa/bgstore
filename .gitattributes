@@ -1,0 +1,3 @@
+# The launcher runs on the reader's Linux shell: it must keep LF line endings.
+launcher/bgstore.app text eol=lf
+*.rs text eol=lf

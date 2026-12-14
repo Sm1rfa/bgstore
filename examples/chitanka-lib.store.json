@@ -1,0 +1,25 @@
+{
+  "id": "chitanka-lib",
+  "name": { "en": "Chitanka", "bg": "Читанка" },
+  "summary": {
+    "en": "Browse, search and download free Bulgarian books from chitanka.info.",
+    "bg": "Разглеждане, търсене и изтегляне на безплатни книги от chitanka.info."
+  },
+  "changelog": {
+    "en": "First release in the store.",
+    "bg": "Първо издание в магазина."
+  },
+  "main": "chitanka.app",
+  "data_dirs": ["system/config/chitanka-lib"],
+  "user_dirs": ["Chitanka"],
+  "requires": {
+    "min_glibc": "2.17",
+    "symbols": ["InkViewMain", "CloseApp", "ScreenWidth", "ScreenHeight", "FullUpdate", "PartialUpdate", "Stretch", "SetWeakTimer"],
+    "optional_symbols": [
+      { "name": "OpenKeyboard", "without": { "en": "No on-screen keyboard: search cannot be typed.", "bg": "Няма екранна клавиатура: не може да се търси." } },
+      { "name": "OpenBook", "without": { "en": "Books open from the Library instead of the app.", "bg": "Книгите се отварят от Библиотеката, не от приложението." } },
+      { "name": "NetConnect", "without": { "en": "Wi-Fi must be connected before starting the app.", "bg": "Wi-Fi трябва да е свързан преди пускане." } }
+    ],
+    "touch": true
+  }
+}

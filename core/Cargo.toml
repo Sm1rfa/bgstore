@@ -1,0 +1,13 @@
+[package]
+name = "bgstore-core"
+version.workspace = true
+edition.workspace = true
+description = "Formats, signatures, compatibility checks and the installer of the PocketBook BG Store"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+ed25519-dalek.workspace = true
+ureq.workspace = true
+zip.workspace = true

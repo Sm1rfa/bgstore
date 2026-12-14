@@ -1,0 +1,22 @@
+{
+  "id": "bgstore",
+  "name": { "en": "BG Store", "bg": "БГ Магазин" },
+  "summary": {
+    "en": "Install, update and remove apps for your PocketBook.",
+    "bg": "Инсталиране, обновяване и премахване на приложения за вашия PocketBook."
+  },
+  "changelog": {
+    "en": "First release.",
+    "bg": "Първо издание."
+  },
+  "main": "bgstore.app",
+  "data_dirs": ["system/config/bgstore"],
+  "requires": {
+    "min_glibc": "2.17",
+    "symbols": ["InkViewMain", "CloseApp", "ScreenWidth", "ScreenHeight", "FullUpdate", "PartialUpdate", "Stretch", "SetWeakTimer"],
+    "optional_symbols": [
+      { "name": "NetConnect", "without": { "en": "Wi-Fi is not switched on by the store; connect first.", "bg": "Магазинът не включва Wi-Fi сам; свържете се преди това." } }
+    ],
+    "touch": true
+  }
+}
